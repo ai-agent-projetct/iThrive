@@ -42,8 +42,15 @@ RedirectMatch 404 ^/(README\.md|package(-lock)?\.json)$
   ExpiresByType text/css                "access plus 1 year"
   ExpiresByType application/javascript  "access plus 1 year"
   ExpiresByType image/svg+xml           "access plus 1 year"
+  # Films are the heaviest files on the site; a returning visitor should not
+  # download one twice. Same filemtime cache-busting applies.
+  ExpiresByType video/mp4               "access plus 1 year"
+  ExpiresByType video/webm              "access plus 1 year"
   ExpiresDefault                        "access plus 1 hour"
 </IfModule>
+
+# Some Apache builds do not map .webm; served as text/plain, browsers refuse it.
+AddType video/webm .webm
 
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"

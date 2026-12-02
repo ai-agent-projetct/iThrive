@@ -186,6 +186,9 @@ if ($galleryFiles !== []):
          pause and sound buttons. */ ?>
 <?php
 $filmRel   = 'assets/video/case-studies/' . $study['slug'] . '.mp4';
+// The same film as VP9, which Chrome, Edge and Firefox pick first because it is
+// the smaller download; Safari skips it and takes the H.264 MP4 underneath.
+$webmRel   = 'assets/video/case-studies/' . $study['slug'] . '.webm';
 $posterRel = 'assets/img/case-video/' . $study['slug'] . '.jpg';
 if (is_file(ROOT_PATH . '/' . $filmRel)):
     $GLOBALS['ithrive_needs_casefilm'] = true;
@@ -200,7 +203,10 @@ if (is_file(ROOT_PATH . '/' . $filmRel)):
   <div class="case-film-stage" data-reveal style="--d:2">
     <video class="case-film-video" data-case-film controls muted loop playsinline preload="metadata"
            <?= is_file(ROOT_PATH . '/' . $posterRel) ? 'poster="' . e(asset($posterRel)) . '"' : '' ?>
-           width="1920" height="1080" aria-label="<?= e($study['client']) ?> product walkthrough">
+           width="1280" height="720" aria-label="<?= e($study['client']) ?> product walkthrough">
+      <?php if (is_file(ROOT_PATH . '/' . $webmRel)): ?>
+      <source src="<?= e(asset($webmRel)) ?>" type="video/webm">
+      <?php endif; ?>
       <source src="<?= e(asset($filmRel)) ?>" type="video/mp4">
     </video>
     <div class="case-film-controls" hidden>
