@@ -27,6 +27,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/case-study-medical-ai.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/ai_healthcare.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/ai_healthcare.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">HEALTHCARE AI</span>
@@ -55,6 +56,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/case-study-fleet-ai.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/taxi_ai.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/taxi_ai.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">LOGISTICS &amp; MOBILITY</span>
@@ -83,6 +85,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/case-study-voice-ai.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/foodtime.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/foodtime.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">E-COMMERCE &amp; RETAIL</span>
@@ -111,6 +114,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/case-study-biotech-ai.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/meetoo_dating.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/meetoo_dating.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">BIOTECH &amp; AI</span>
@@ -139,6 +143,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/resource-developer-workbench.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/foodtime.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/foodtime.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">HOSPITALITY AI</span>
@@ -167,6 +172,7 @@
             <div class="case-card corner-bracket-wrap">
                 <div class="case-preview-wrap">
                     <video autoplay muted loop playsinline poster="<?= e(asset('assets/img/aidev/industry-smartcity-ai.jpg')) ?>">
+                        <source src="<?= e(asset('videos/aidev/ai_healthcare.webm')) ?>" type="video/webm">
                         <source src="<?= e(asset('videos/aidev/ai_healthcare.mp4')) ?>" type="video/mp4">
                     </video>
                     <span class="case-tag-badge">3D WEB &amp; AGENTS</span>
