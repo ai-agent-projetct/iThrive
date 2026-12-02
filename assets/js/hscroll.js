@@ -101,12 +101,14 @@
      * megabytes on load to show two panels.
      */
     const vids = Array.from(section.querySelectorAll('[data-hpanel-video]'));
+    // The VP9 WebM is the smaller file; Safari versions without VP9 get the MP4.
+    const webm = vids.length && vids[0].canPlayType('video/webm; codecs="vp9"') !== '';
     if (vids.length && 'IntersectionObserver' in window) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
           const v = e.target;
           if (e.isIntersecting) {
-            if (!v.src && v.dataset.src) v.src = v.dataset.src;
+            if (!v.src && v.dataset.src) v.src = (webm && v.dataset.srcWebm) || v.dataset.src;
             const play = v.play();
             if (play && play.catch) play.catch(() => {});
           } else {

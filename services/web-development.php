@@ -738,6 +738,9 @@ require dirname(__DIR__) . '/includes/header.php';
               <video class="hpanel-media" data-hpanel-video
                      muted loop playsinline preload="none" disablepictureinpicture
                      poster="<?= e(asset('assets/img/work/' . $wk['slug'] . '.jpg')) ?>"
+                     <?php if (is_file(ROOT_PATH . '/assets/video/work/' . $wk['slug'] . '.webm')): ?>
+                     data-src-webm="<?= e(asset('assets/video/work/' . $wk['slug'] . '.webm')) ?>"
+                     <?php endif; ?>
                      data-src="<?= e(asset('assets/video/work/' . $wk['slug'] . '.mp4')) ?>"></video>
             <?php else: ?>
               <img class="hpanel-media" src="<?= e(asset('assets/img/work/' . $wk['slug'] . '.jpg')) ?>"
